@@ -57,6 +57,15 @@ To work out before filming:
 - The app calls AI use "AI requests", not tokens. Use the same word in the video.
 - How adding a feature to a lower plan is priced.
 
+## Video idea for later: builders, quoting materials from plans
+
+Audience: builders.
+Point: Zynktra has built-in quoting that works out material amounts from plans.
+
+To work out before filming:
+- "Builder" isn't one of the 20 trades listed in the app yet.
+- Check how accurate the material amounts are on real plans before claiming it (there was earlier work on PDF import quoting accuracy).
+
 ## Video idea for later: first time using an app
 
 Audience: owners still on paper, whiteboards or texts. Keep it separate from the switching video.
