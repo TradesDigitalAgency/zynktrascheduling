@@ -1,0 +1,50 @@
+# Zynktra video scripts
+
+Notes from planning the first talking-to-camera videos (2 Dec 2026).
+
+## Video 1: Founder intro (ready to film)
+
+> "Hey, I'm Zayne. I'm a diesel mechanic who's built a scheduling app for trade-based businesses.
+> I built it to give tradie business owners their time back, and to keep them more informed about their business: profit and loss, the quality of their workers' jobs, and tracking and managing their workers' time.
+> Zynktra is there to automate and speed up everything from job booking to the final invoice.
+> Try it free for 21 days. Link's below."
+
+- About 25 seconds.
+- Zayne confirmed profit and loss, job quality tracking and worker time tracking all work.
+
+**Filming tips**
+- Phone, selfie-style, in the workshop or the ute.
+- Natural light, facing a window or outside.
+- Know the four parts and say them naturally. Don't memorise word for word.
+- Do a few takes, post the one that feels most like you.
+
+**Before posting**
+- Check the 21-day free trial is set up at the link people will click. The plans in Zynktra don't show a trial length yet.
+- Pick the trial or the 30-day refund for this video, not both. Leaning towards the trial.
+
+## Video 2: Switching apps (in progress)
+
+Audience: owners already on another app (Tradify, ServiceM8, etc.) who worry switching will be a nightmare.
+
+Draft lines so far:
+
+> "With our Xero and MYOB syncs, we can bring your customers, parts and everything else across, without you having to lift a finger or type a thing.
+> Need job sheets? I can build the ones you need quickly, or we can import or copy the ones you already like."
+
+Still to do:
+- Confirm the Xero and MYOB sync brings across both customers and parts today.
+- Opening line and ending (call to action).
+
+## Video idea for later: first time using an app
+
+Audience: owners still on paper, whiteboards or texts. Keep it separate from the switching video.
+
+## Other ideas from Alfred to film later
+
+- "Customer says you broke it?" — auto electrical: photo before, signature after.
+- "Three techs and you're still the last one out" — Friday arvo.
+- "'Nobody told me.' Heard that this week?" — show the real tech and owner screens.
+
+## Open housekeeping
+
+- Alfred still has a note saying not to claim timesheets / clock-on. Zayne has confirmed they work; update the note when Zayne says so.
