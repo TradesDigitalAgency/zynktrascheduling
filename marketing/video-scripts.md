@@ -2,6 +2,10 @@
 
 Notes from planning the first talking-to-camera videos (2 Dec 2026).
 
+## Core message (for every video)
+
+Zayne, in his words: "I'm here for Australian business, and to make it as smooth as possible."
+
 ## Video 1: Founder intro (ready to film)
 
 > "Hey, I'm Zayne. I'm a diesel mechanic who's built a scheduling app for trade-based businesses.
