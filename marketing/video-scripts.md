@@ -39,6 +39,24 @@ Still to do:
 
 A walkthrough video showing a new customer how to set up their account. Not planned yet.
 
+## Video idea for later: pricing
+
+Points Zayne wants to make:
+- Zynktra is a set (flat) price.
+- Higher tiers unlock more features, but Zayne can also add a feature into a lower plan.
+- The higher the tier, the more AI use you get.
+
+Current plans in the app, for reference (monthly):
+- Solo $59: 1 user, 100 AI requests
+- Starter $149: up to 10 team members, 100 AI requests
+- Professional $400: unlimited team, 400 AI requests
+- Enterprise $750: unlimited team, 800 AI requests
+- Founder: $4,400/year, 5 spots
+
+To work out before filming:
+- The app calls AI use "AI requests", not tokens. Use the same word in the video.
+- How adding a feature to a lower plan is priced.
+
 ## Video idea for later: first time using an app
 
 Audience: owners still on paper, whiteboards or texts. Keep it separate from the switching video.
