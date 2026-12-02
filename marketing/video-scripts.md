@@ -35,6 +35,10 @@ Still to do:
 - Confirm the Xero and MYOB sync brings across both customers and parts today.
 - Opening line and ending (call to action).
 
+## Video idea for later: how to set up your Zynktra
+
+A walkthrough video showing a new customer how to set up their account. Not planned yet.
+
 ## Video idea for later: first time using an app
 
 Audience: owners still on paper, whiteboards or texts. Keep it separate from the switching video.
