@@ -45,6 +45,15 @@ Audience: owners still on paper, whiteboards or texts. Keep it separate from the
 - "Three techs and you're still the last one out" — Friday arvo.
 - "'Nobody told me.' Heard that this week?" — show the real tech and owner screens.
 
+## To build: prebuilt phrases and job sheets for each industry
+
+- **Phrases:** the tap-to-add sentences techs use for job descriptions instead of typing (`job_sheet_phrases` table).
+  - Only 5 exist so far, all for one business, all diesel/mechanic: Quarterly Service, Service, Clutch, R&R Head, Brake Booster.
+  - None are prebuilt for other trades yet.
+- **Job sheets:** no job sheet templates exist yet (`job_sheet_templates` is empty).
+- The app already has 20 trades to build for: Plumber, Electrician, HVAC / Air Conditioning, Carpenter, Painter, Landscaper, Cleaner, Roofer, Concreter, Tiler, Fencer, Locksmith, Pest Control, Mechanic, Appliance Repair, Glazier, Flooring, Demolition, Handyman, Other.
+- Ties into the switching video: prebuilt sheets make "we set it up for you" easy to deliver.
+
 ## Open housekeeping
 
 - Alfred still has a note saying not to claim timesheets / clock-on. Zayne has confirmed they work; update the note when Zayne says so.
